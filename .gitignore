@@ -4,9 +4,8 @@ _site
 .idea
 .devcontainer/
 .gemini/
+.lycheeignore
 /*.json
-!/package.json
-!/package-lock.json
 /*.js
 /*.txt
 .jekyll-cache

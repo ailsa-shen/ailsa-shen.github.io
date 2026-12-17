@@ -34,7 +34,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a third-year undergraduate at the [California Institute of Technology](https://www.caltech.edu/). My research focuses on mechanistic interpretability and representation learning. In particular, I am interested in understanding the internal representations of neural networks, why specific structures emerge, and how they shape model behavior. I’m also interested in the mathematical foundations of machine learning, as well as in understanding how artificial and biological intelligence intersect.
+I am a third-year undergraduate at the [California Institute of Technology](https://www.caltech.edu/). My research interests lie in mechanistic interpretability, representation learning, and emergent intelligence. In particular, I am interested in understanding why neural networks develop the internal representations they do, how specific structures emerge, and how these structures support computation and intelligent behavior. I’m also interested in the mathematical foundations of machine learning and the connections between artificial and biological intelligence.
 
 Currently, I am a member of Caltech's [AI + Science Lab](https://tensorlab.cms.caltech.edu/), where I work on mechanistic interpretability for neural operators with [Prof. Anima Anandkumar](https://tensorlab.cms.caltech.edu/users/anima/index.html) and [Prof. Bahareh Tolooshams](https://btolooshams.github.io/). I also work with the [RyCo Lab](https://rycolab.io/) at ETH Zurich in psycholinguistics and cognitive modelling, advised by [Prof. Ryan Cotterell](https://rycolab.io/authors/ryan/) and [Dr. Karolina Stańczak](https://karstanczak.github.io/).
 
